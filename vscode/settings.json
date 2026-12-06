@@ -21,6 +21,7 @@
     "editor.cursorBlinking": "solid",
     "editor.cursorSmoothCaretAnimation": "on",
     "editor.cursorStyle": "line-thin",
+    "editor.roundedSelection": false,
 
     // Window
     "window.zoomPerWindow": false,
@@ -39,67 +40,76 @@
     "txtsyntax.enableHighlightLine": true,
     "txtsyntax.showHighlightSidebar": true,
 
-    // Terminal (must be off for transparency)
+    // Terminal
     "terminal.integrated.gpuAcceleration": "off",
 
     // Vibrancy
     "vscode_vibrancy.type": "acrylic",
-    "vscode_vibrancy.opacity": 0.6,
-    "vscode_vibrancy.theme": "Default Dark",
-    "vscode_vibrancy.preferredDarkTheme": "Default Dark",
+    "vscode_vibrancy.opacity": 0.22,
+    "vscode_vibrancy.theme": "Dark (Only Subbar)",
+    "vscode_vibrancy.backgroundOverride": "#282c34",
+    "vscode_vibrancy.disableColorCustomizations": true,
 
-    // Transparent colors (One Dark Pro only)
+    // Colors
     "workbench.colorCustomizations": {
         "[One Dark Pro]": {
             // Editor
-            "editor.background": "#282c34f2",
-            "editorGutter.background": "#282c34f2",
+            "editor.background": "#282c3440",
+            "editorGutter.background": "#282c3400",
             "editorStickyScroll.background": "#282c34f2",
             "editorStickyScrollGutter.background": "#282c34f2",
-            "minimap.background": "#282c34f2",
+            "minimap.background": "#282c3400",
+            "breadcrumb.background": "#282c3400",
             "editor.lineHighlightBorder": "#00000000",
+            "editor.lineHighlightBackground": "#2c313ccc",
 
-            // Base layers
+            // Selection
+            "editor.selectionBackground": "#404859",
+            "editor.inactiveSelectionBackground": "#343a46",
+
+            // Base
             "editorPane.background": "#282c3400",
             "editorGroup.background": "#282c3400",
-            "editorGroupHeader.tabsBackground": "#282c3400",
             "editorGroupHeader.noTabsBackground": "#282c3400",
-            "breadcrumb.background": "#282c3400",
-            "panel.background": "#282c3400",
-            "titleBar.activeBackground": "#21252b00",
-            "titleBar.inactiveBackground": "#21252b00",
+
+            // Title bar
+            "titleBar.activeBackground": "#282c3499",
+            "titleBar.inactiveBackground": "#282c3499",
 
             // Tabs
-            "tab.activeBackground": "#282c3400",
-            "tab.unfocusedActiveBackground": "#282c3400",
-            "tab.inactiveBackground": "#21252bcc",
-            "tab.unfocusedInactiveBackground": "#21252bcc",
-            "tab.border": "#00000000",
+            "editorGroupHeader.tabsBackground": "#21252b99",
+            "tab.activeBackground": "#282c3440",
+            "tab.unfocusedActiveBackground": "#282c3440",
+            "tab.inactiveBackground": "#21252b00",
+            "tab.unfocusedInactiveBackground": "#21252b00",
+            "tab.border": "#181a1f",
 
             // Sidebar
-            "sideBar.background": "#21252bcc",
-            "sideBarTitle.background": "#21252bcc",
-            "sideBarSectionHeader.background": "#21252bcc",
+            "sideBar.background": "#21252b99",
+            "sideBarTitle.background": "#21252b00",
+            "sideBarSectionHeader.background": "#282c3400",
             "sideBarSectionHeader.border": "#00000000",
-            "sideBarStickyScroll.background": "#21252bcc",
+            "sideBarStickyScroll.background": "#21252bf2",
             "sideBar.border": "#00000000",
 
-            // Activity bar & status bar
-            "activityBar.background": "#21252bcc",
+            // Activity bar
+            "activityBar.background": "#282c3499",
             "activityBar.border": "#00000000",
-            "statusBar.background": "#21252bcc",
-            "statusBar.noFolderBackground": "#21252bcc",
 
-            // Terminal & panel
-            "terminal.background": "#00000000",
+            // Status bar
+            "statusBar.background": "#21252b99",
+            "statusBar.noFolderBackground": "#21252b99",
+
+            // Panel
+            "panel.background": "#282c3499",
+            "terminal.background": "#282c3400",
             "panelStickyScroll.background": "#282c34f2",
             "terminalStickyScroll.background": "#282c34f2",
 
             // List
-            "list.inactiveSelectionBackground": "#ffffff10",
-            "list.hoverBackground": "#ffffff10",
-            "list.activeSelectionBackground": "#ffffff1a",
-            "tree.indentGuidesStroke": "#ffffff20",
+            "list.activeSelectionBackground": "#2c313acc",
+            "list.inactiveSelectionBackground": "#323842cc",
+            "tree.indentGuidesStroke": "#ffffff1d",
 
             // Popups
             "inlineChat.background": "#21252bf2",
